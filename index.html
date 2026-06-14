@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrap">
+    <h1>Product Card States with <code>data-status</code></h1>
+
+    <div class="cards">
+      <article class="card" data-status="new">
+        <span class="badge"></span>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop" alt="Zapatilla roja deportiva">
+        <div class="content">
+          <h2>Velocity Runner</h2>
+          <p>$45500</p>
+          <button>Ver Producto</button>
+        </div>
+      </article>
+
+      <article class="card" data-status="Oferta">
+        <span class="badge"></span>
+        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&auto=format&fit=crop" alt="Zapatilla urbana marrón">
+        <div class="content">
+          <h2>Cloud Street</h2>
+          <p>$64000</p>
+          <button>Ver Producto</button>
+        </div>
+      </article>
+
+      <article class="card" data-status="unavailable">
+        <span class="badge"></span>
+        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&auto=format&fit=crop" alt="Zapatilla blanca">
+        <div class="content">
+          <h2>Retro Low</h2>
+          <p>$112000</p>
+          <button>Ver Producto</button>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
